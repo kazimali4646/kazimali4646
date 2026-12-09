@@ -24,7 +24,7 @@ I'm **Kazim Ali**, a PHP developer who builds **WordPress plugins, WooCommerce s
 | | |
 |---|---|
 | 💼 **Focus** | WordPress & WooCommerce development · Laravel apps |
-| 📍 **Location** | Pakistan 🇵🇰 |
+| 📍 **Location** | St. Petersburg, Florida, USA 🇺🇸 |
 | ⚙️ **Backend** | PHP · Laravel · WordPress (hooks, REST API, WP-Cron) · MySQL |
 | 🛒 **E-commerce** | WooCommerce · Custom checkout & cart logic · Coupons · HPOS |
 | 🎨 **Frontend** | JavaScript · Blade · Tailwind CSS · HTML5 · CSS3 |
