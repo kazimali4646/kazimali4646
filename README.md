@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21759B,100:7F54B3&height=180&section=header&text=Kazim%20Ali&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=WordPress%20%C2%B7%20WooCommerce%20%C2%B7%20Laravel%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kazim Ali banner" />
+<img src="./wallpaper.png" alt="Kazim Ali banner" width="100%" />
 
 <div align="center">
 
@@ -24,7 +24,7 @@ I'm **Kazim Ali**, a PHP developer who builds **WordPress plugins, WooCommerce s
 | | |
 |---|---|
 | 💼 **Focus** | WordPress & WooCommerce development · Laravel apps |
-| 📍 **Location** | St. Petersburg, Florida, USA 🇺🇸 |
+| 📍 **Location** | Pakistan 🇵🇰 |
 | ⚙️ **Backend** | PHP · Laravel · WordPress (hooks, REST API, WP-Cron) · MySQL |
 | 🛒 **E-commerce** | WooCommerce · Custom checkout & cart logic · Coupons · HPOS |
 | 🎨 **Frontend** | JavaScript · Blade · Tailwind CSS · HTML5 · CSS3 |
